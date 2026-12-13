@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roadha.online | Iftar Menus &amp; Ramadan Promotions in the Maldives</title>
+<meta name="description" content="Roadha.online is the Maldives' Ramadan digital destination: discover Iftar restaurants and cafés, Ramadan offers and Tharaweesh offers in one place.">
+<meta property="og:title" content="Roadha.online | The Maldives' Ramadan Digital Destination">
+<meta property="og:description" content="One Platform. Every Ramadan Offer. Connecting the Maldives.">
+<meta property="og:image" content="images/brand/roadha-logo.png">
+<meta name="theme-color" content="#3A8F2E">
+<link rel="icon" href="images/brand/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="Roadha.online home"><img src="images/brand/roadha-logo.png" alt="Roadha.online"></a>
+</div></header>
+
+<main class="wrap">
+  <!-- PACKAGE 1: MAIN SPONSOR (below logo, above listings) -->
+  <div id="slot-main" class="slot-main"></div>
+
+  <!-- Ramadan hero. Optional photo: images/hero/ramadan-mubarak.jpg (recommended 1600 x 400) -->
+  <section class="hero" id="hero">
+    <img class="bg" id="hero-img" src="images/hero/ramadan-mubarak.jpg" alt="" hidden>
+    <div class="txt">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><mask id="cm"><rect width="100" height="100" fill="#fff"/><circle cx="64" cy="42" r="36" fill="#000"/></mask><circle cx="50" cy="50" r="46" fill="#fff" mask="url(#cm)"/></svg>
+      <div><h1 id="hero-title">Ramadan Mubarak</h1><p id="hero-sub"></p></div>
+    </div>
+  </section>
+  <!-- Main categories: filter the list below -->
+  <nav class="cats" id="cats" aria-label="Browse by category">
+    <button class="cat" data-c="Iftar" type="button"><span class="ib"><svg class="i" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></span><span class="ct"><b>Iftar Menus</b><small data-n="Iftar"></small></span></button>
+    <button class="cat dark" data-c="Tharaweesh" type="button"><span class="ib"><svg class="i" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span><span class="ct"><b>Tharaweesh Menus</b><small data-n="Tharaweesh"></small></span></button>
+    <button class="cat red" data-c="Promo" type="button"><span class="ib"><svg class="i" viewBox="0 0 24 24"><path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z"/><circle cx="7.5" cy="7.5" r=".6"/></svg></span><span class="ct"><b>Ramadan Promotions</b><small data-n="Promo"></small></span></button>
+  </nav>
+
+  <!-- Ramadan Promotions preview strip (paid promotions, MVR 500 each) -->
+  <section class="strip" id="strip" hidden>
+    <div class="sec-head"><h2>Ramadan Promotions</h2><button class="btn ghost" id="see-promos" type="button">See all promotions</button></div>
+    <div class="strip-row" id="strip-row"></div>
+  </section>
+  <div class="sec-head" id="restaurants">
+    <h2 id="list-title">Our Restaurants</h2>
+    <div class="chips" id="chips" role="group" aria-label="Filter by area"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+
+  <!-- PACKAGE 3: HOMEPAGE ROTATING BANNER (bottom of homepage) -->
+  <div id="slot-rot" class="slot-rot"></div>
+
+  <section class="cta" id="join">
+    <div><h3>Want to add your menu?</h3><p>Restaurants and cafés can join and list their Ramadan offers free of charge.</p></div>
+    <div class="btn-row" id="cta-btns"></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <img src="images/brand/roadha-logo.png" alt="Roadha.online">
+  <div class="contact"><span>Contact us:</span><div class="soc" id="soc"></div></div>
+  <div class="legal"><span>© <span id="yr"></span> Roadha.online · The Maldives' Ramadan Digital Destination.</span></div>
+</div></footer>
+
+<script src="api/data.php"></script>
+<script src="js/app.js"></script>
+<script>RoadhaHome();</script>
+</body>
+</html>

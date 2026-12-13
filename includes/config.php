@@ -5,9 +5,9 @@
    and paste them between the quotes below.
    ============================================================ */
 define('DB_HOST', 'localhost');
-define('DB_NAME', 'PASTE_DATABASE_NAME_HERE');
-define('DB_USER', 'PASTE_DATABASE_USERNAME_HERE');
-define('DB_PASS', 'PASTE_DATABASE_PASSWORD_HERE');
+define('DB_NAME', 'u646776029_roadha');
+define('DB_USER', 'u646776029_roadha');
+define('DB_PASS', '!D9e9j$^$niv');
 
 /* Leave everything below as it is. */
 define('DB_DRIVER', 'mysql');
